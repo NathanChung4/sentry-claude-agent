@@ -2,6 +2,8 @@
 
 [Sentry Agent Tracing](https://docs.sentry.io/product/insights/ai/agents/) for the [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) (Python).
 
+**Write-up:** [My web-only research agent had my email attached. Sentry traces caught it and cut costs 70%.](https://dev.to/nathan_chung_cb99c9e37cd0/my-web-only-research-agent-had-my-email-attached-sentry-traces-caught-it-and-cut-costs-70-4dol) What this tracer found in a real two-agent setup, with a 24-run before/after.
+
 Sentry has integrations for the Anthropic client, OpenAI Agents, LangChain and others, but not for the Claude Agent SDK. This library is a drop-in replacement for `query()` that turns the SDK's message stream into Sentry's `gen_ai` spans, with subagent handoffs nested and token counts that match the SDK's own totals.
 
 ```
