@@ -20,5 +20,9 @@ classifiers = [
     "Topic :: System :: Monitoring",
 ]
 
+[project.urls]
+Homepage = "https://github.com/NathanChung4/sentry-claude-agent"
+Issues = "https://github.com/NathanChung4/sentry-claude-agent/issues"
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/sentry_claude_agent"]

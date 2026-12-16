@@ -19,7 +19,7 @@ invoke_agent coordinator
 ## Install
 
 ```bash
-pip install git+https://github.com/NathanChung4/sentry-claude-agent
+pip install sentry-claude-agent
 ```
 
 ## Use
