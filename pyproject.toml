@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sentry-claude-agent"
+version = "0.1.0"
+description = "Sentry Agent Tracing for the Claude Agent SDK: nested subagent spans and token counts that add up"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "claude-agent-sdk>=0.2",
+    "sentry-sdk>=3.1,<4",
+]
+keywords = ["sentry", "tracing", "claude", "agents", "observability", "llm"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: System :: Monitoring",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sentry_claude_agent"]
